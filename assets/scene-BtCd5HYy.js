@@ -1,4 +1,4 @@
-import{i as se,j as ae,k as ce,c as A,P as re,l as we,m as ye,n as L,o as te,V as C,G as T,Q as ne,p as xe,T as ge,b as ie,a as le,q as fe,L as be,r as Me,e as ze,s as Pe,W as Se,f as ke,O as Ae}from"./three-DCuyrdGp.js";import{R as Ve}from"./RoundedBoxGeometry-DqF9-lnf.js";import{t as j,s as _,a as E,l as de,b as Fe}from"./App-CbPF4u-S.js";import"./index-DTYIxPwk.js";import"./identity-CDn32SRk.js";import"./motion-Bof6PphJ.js";const he=`
+import{i as se,j as ae,k as ce,c as A,P as re,l as we,m as ye,n as L,o as te,V as C,G as T,Q as ne,p as xe,T as ge,b as ie,a as le,q as fe,L as be,r as Me,e as ze,s as Pe,W as Se,f as ke,O as Ae}from"./three-DCuyrdGp.js";import{R as Ve}from"./RoundedBoxGeometry-DqF9-lnf.js";import{t as j,s as _,a as E,l as de,b as Fe}from"./App-De1ax6PP.js";import"./index-Dd9uGzwA.js";import"./identity-DkjjVaxJ.js";import"./motion-Bof6PphJ.js";const he=`
   varying vec3 N, P;
   varying vec2 tex;
   void main() {
